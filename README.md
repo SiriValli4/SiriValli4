@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Siri Valli 👋
 
-<!--
-**SiriValli4/SiriValli4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Mathematics & Computing** undergraduate focused on symbolic mathematics, scientific computing, and graph algorithms in Python and C++.
 
-Here are some ideas to get you started:
+#### 🛠 Technical Skills
+- **Languages:** Python, C++, Java, SQL
+- **Mathematics & Algorithms:** Calculus, Differential Equations, Linear Algebra, Probability & Statistics, Data Structures & Algorithms (DSA / DAA), Automata Theory
+- **Tools & Ecosystem:** Git, GitHub, LaTeX, NumPy, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Projects
+- **Landslide Susceptibility & Prediction System (SIH):** Built a data-driven predictive pipeline combining environmental features and machine learning models.
+- **Automated HR Workflow Assistant:** Designed an AI-driven workflow tool to automate screening and operational tasks.
+
+#### 🌱 Currently Focusing On
+- Contributing to open-source scientific, mathematical, and algorithmic software in Python and C++
+- Collaborative Git workflows (branching, pull requests) and automated testing (`pytest`)
